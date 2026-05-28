@@ -1,0 +1,16 @@
+pyproject.toml
+src/bank_simulation/__init__.py
+src/bank_simulation/cli.py
+src/bank_simulation/config.py
+src/bank_simulation/domain.py
+src/bank_simulation/experiments.py
+src/bank_simulation/metrics.py
+src/bank_simulation/plots.py
+src/bank_simulation/simulation.py
+src/bank_simulation.egg-info/PKG-INFO
+src/bank_simulation.egg-info/SOURCES.txt
+src/bank_simulation.egg-info/dependency_links.txt
+src/bank_simulation.egg-info/entry_points.txt
+src/bank_simulation.egg-info/requires.txt
+src/bank_simulation.egg-info/top_level.txt
+tests/test_simulation.py

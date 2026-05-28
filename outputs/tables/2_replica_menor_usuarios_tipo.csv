@@ -1,0 +1,5 @@
+tipo_usuario,replica_id,config_name,p_retiro,cantidad_usuarios
+RAPIDO,16,5. Especializado (2R - 2P),0.3,11
+NORMAL,3,3. Especializado (2R - 1P),0.3,23
+LENTO,9,3. Especializado (2R - 1P),0.3,24
+MUY_LENTO,10,3. Especializado (2R - 1P),0.3,29

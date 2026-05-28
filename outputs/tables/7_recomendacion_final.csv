@@ -1,0 +1,4 @@
+p_retiro,cajeros_recomendados,configuracion_optima,espera_promedio_optima,utilizacion_promedio_optima,justificacion
+0.3,3,1. Tres Mixtos (3M),1.6086858716544088,0.5199897916645579,"Con p_retiro=0.3, la mejor opción de 3 cajeros es 1. Tres Mixtos (3M) con una espera promedio de 1.61 min (Utilización: 52.0%). No se justifica contratar un 4to cajero ya que se cumple el SLA de espera (< 5 min)."
+0.5,3,1. Tres Mixtos (3M),1.083830484793451,0.47961803607360665,"Con p_retiro=0.5, la mejor opción de 3 cajeros es 1. Tres Mixtos (3M) con una espera promedio de 1.08 min (Utilización: 48.0%). No se justifica contratar un 4to cajero ya que se cumple el SLA de espera (< 5 min)."
+0.7,3,1. Tres Mixtos (3M),0.7562286584823656,0.43922494329207595,"Con p_retiro=0.7, la mejor opción de 3 cajeros es 1. Tres Mixtos (3M) con una espera promedio de 0.76 min (Utilización: 43.9%). No se justifica contratar un 4to cajero ya que se cumple el SLA de espera (< 5 min)."
